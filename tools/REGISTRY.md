@@ -32,15 +32,15 @@ Writes on the hosted connector authorize through the OAuth sign-in. With the loc
 
 | Tool | Tier | Used by |
 |-|-|-|
-| `sonar_list_products`, `sonar_list_apps`, `sonar_get_app` | Indie | rank-tracking, keyword-research, competitor-analysis, review-analysis, app-marketing-context, screenshot-studio |
-| `sonar_app_overview` | Indie | rank-tracking, aso-audit, app-marketing-context |
-| `sonar_app_keywords`, `sonar_app_rankings`, `sonar_keyword_rankings` | Indie | rank-tracking |
-| `sonar_app_changes` | Indie | rank-tracking, competitor-analysis |
+| `sonar_list_products`, `sonar_list_apps`, `sonar_get_app` | Indie | rank-tracking, weekly-review, keyword-research, competitor-analysis, review-analysis, app-marketing-context, screenshot-studio |
+| `sonar_app_overview` | Indie | rank-tracking, weekly-review, aso-audit, app-marketing-context |
+| `sonar_app_keywords`, `sonar_app_rankings`, `sonar_keyword_rankings` | Indie | rank-tracking, weekly-review |
+| `sonar_app_changes` | Indie | rank-tracking, weekly-review, competitor-analysis |
 | `sonar_competitor_keywords`, `sonar_competitor_landscape` | Indie | competitor-analysis |
-| `sonar_discovered_keywords` | Indie | keyword-research, metadata-optimization, rank-tracking |
+| `sonar_discovered_keywords` | Indie | keyword-research, metadata-optimization, rank-tracking, weekly-review |
 | `sonar_review_insights` | Indie | review-analysis, competitor-analysis, aso-audit |
-| `sonar_list_alerts`, `sonar_alert_events` | Indie | rank-tracking |
-| `sonar_portfolio` | Agency | rank-tracking |
+| `sonar_list_alerts`, `sonar_alert_events` | Indie | rank-tracking, weekly-review |
+| `sonar_portfolio` | Agency | rank-tracking, weekly-review |
 | `sonar_app_sales` | Agency + App Store Connect (iOS) | revenue-analysis |
 | `sonar_app_engagement` | Agency + App Store Connect (iOS) | aso-audit, metadata-optimization |
 

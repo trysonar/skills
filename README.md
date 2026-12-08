@@ -8,7 +8,7 @@ Powered by live data from [Sonar](https://trysonar.app) — keyword popularity (
 
 ## Install in Claude
 
-This repo is a Claude plugin (`sonar-aso`): the ten workflow skills below plus Sonar's hosted MCP server (`https://trysonar.app/mcp`), the same server as the Sonar ASO connector.
+This repo is a Claude plugin (`sonar-aso`): the eleven workflow skills below plus Sonar's hosted MCP server (`https://trysonar.app/mcp`), the same server as the Sonar ASO connector.
 
 **Claude (claude.ai, desktop, Cowork):** open **Customize > Plugins**, find **Sonar ASO** in the plugin directory, and add it. Then connect the bundled Sonar connector from the plugin's **Connectors** tab.
 
@@ -56,10 +56,11 @@ Then ask your agent:
 "How much do the top meditation apps make?"
 "What's moving on the health & fitness grossing chart this week?"
 "Set up daily rank tracking for my app and 3 competitors"
+"Run my weekly review and tell me what to do next"
 "Write me 3 title/subtitle variants under the character limits"
 ```
 
-Or invoke a workflow directly: `/keyword-research`, `/metadata-optimization`, `/competitor-analysis`, `/aso-audit`, `/review-analysis`, `/revenue-analysis`, `/market-discovery`, `/rank-tracking`, `/screenshot-studio`, `/app-marketing-context` (in the Claude Code plugin they're namespaced, e.g. `/sonar-aso:keyword-research`).
+Or invoke a workflow directly: `/keyword-research`, `/metadata-optimization`, `/competitor-analysis`, `/aso-audit`, `/review-analysis`, `/revenue-analysis`, `/market-discovery`, `/rank-tracking`, `/weekly-review`, `/screenshot-studio`, `/app-marketing-context` (in the Claude Code plugin they're namespaced, e.g. `/sonar-aso:keyword-research`).
 
 ## Skills
 
@@ -80,6 +81,7 @@ Or invoke a workflow directly: `/keyword-research`, `/metadata-optimization`, `/
 | [metadata-optimization](skills/metadata-optimization/SKILL.md) | Title, subtitle, keyword field, and description — 3 variants with exact character counts |
 | [aso-audit](skills/aso-audit/SKILL.md) | 0–100 listing health score with check breakdown and prioritized fixes |
 | [rank-tracking](skills/rank-tracking/SKILL.md) | Daily rank tracking, competitor monitoring, alerts, and the dashboard scoreboard; interpret rank history |
+| [weekly-review](skills/weekly-review/SKILL.md) | A read-only weekly check on your tracked apps: what moved, what competitors changed, three things to do next; can run on a schedule |
 | [screenshot-studio](skills/screenshot-studio/SKILL.md) | Build, localize, and export store-ready screenshot sets as code |
 
 ### Foundation
@@ -89,7 +91,7 @@ Or invoke a workflow directly: `/keyword-research`, `/metadata-optimization`, `/
 | [app-marketing-context](skills/app-marketing-context/SKILL.md) | A shared context document (app, audience, competitors, goals) that every other skill reads first |
 | [sonar-aso](skills/sonar-aso/SKILL.md) | Tool reference — every Sonar MCP tool with required arguments, costs, and access tiers |
 
-Skills reference each other — `competitor-analysis` hands gap keywords to `keyword-research`, which feeds `metadata-optimization`, whose changes are measured by `rank-tracking`. The root [SKILL.md](SKILL.md) routes between them for agents that import the repo root.
+Skills reference each other — `competitor-analysis` hands gap keywords to `keyword-research`, which feeds `metadata-optimization`, whose changes are measured by `rank-tracking` and read back every week by `weekly-review`. The root [SKILL.md](SKILL.md) routes between them for agents that import the repo root.
 
 ## MCP server
 
