@@ -21,6 +21,7 @@ Read only the focused workflow that matches the user's intent:
 | Estimate or benchmark app revenue, or read App Store Connect sales | `skills/revenue-analysis/SKILL.md` |
 | Scan top charts, find movers and rising apps or niches | `skills/market-discovery/SKILL.md` |
 | Track ranks, read how a tracked app is doing, competitors, alerts, portfolio | `skills/rank-tracking/SKILL.md` |
+| Weekly check on tracked apps, what changed and what to do next, scheduling it | `skills/weekly-review/SKILL.md` |
 | Generate or translate App Store screenshots | `skills/screenshot-studio/SKILL.md` |
 | Capture reusable app, audience, competitor, and goal context | `skills/app-marketing-context/SKILL.md` |
 | Exact tool names, parameters, costs, and access tiers | `skills/sonar-aso/SKILL.md` |

@@ -2,7 +2,7 @@
 name: rank-tracking
 description: When the user wants ongoing, automated monitoring — daily keyword rank tracking, competitor tracking, rank history, "how is my app doing", alerts on rank drops and competitor moves, or a multi-app portfolio view for the App Store or Google Play. Also use when the user mentions "track my rankings", "rank tracker", "rank history", "set up alerts", "monitor competitors", "my dashboard", or "did my update move rankings". Requires a Sonar Indie or Agency plan (a trial counts). For one-off keyword scoring, see keyword-research.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # Rank tracking
@@ -72,6 +72,7 @@ Plans cap the number of tracked apps and keywords; a plan-limit error states the
 
 ## Related skills
 
+- `weekly-review` — the weekly reading of what this tracks, with next actions; offer it once tracking is set up
 - `keyword-research` — decide what deserves a tracking slot
 - `competitor-analysis` — act on the competitor moves tracking surfaces
 - `metadata-optimization` — ship changes, then measure them here
